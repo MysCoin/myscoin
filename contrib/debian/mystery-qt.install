@@ -1,0 +1,6 @@
+usr/local/bin/mystery-qt usr/bin
+share/pixmaps/mystery32.xpm usr/share/pixmaps
+share/pixmaps/mystery16.xpm usr/share/pixmaps
+share/pixmaps/mystery128.png usr/share/pixmaps
+debian/mystery-qt.desktop usr/share/applications
+debian/mystery-qt.protocol usr/share/kde4/services/

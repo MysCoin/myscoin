@@ -1,0 +1,14 @@
+diff --git a/contrib/relic/src/md/blake2.h b/contrib/relic/src/md/blake2.h
+index 5d7a42e..a1f1b2e 100644
+--- a/contrib/relic/src/md/blake2.h
++++ b/contrib/relic/src/md/blake2.h
+@@ -18,8 +18,10 @@
+ #include <stdint.h>
+ 
+ #if defined(_MSC_VER)
+ #define ALIGNME(x)  __declspec(align(x))
++#elif defined(__MINGW32__) || defined(__MINGW64__)
++#define ALIGNME(x)
+ #else
+ #define ALIGNME(x)  __attribute__((aligned(x)))
+ #endif

@@ -1,0 +1,13 @@
+[Desktop Entry]
+Encoding=UTF-8
+Name=Mystery Core
+Comment=Mystery P2P Cryptocurrency
+Comment[de]=Verbinde mit dem Mystery peer-to-peer Netzwerk
+Comment[fr]=Mystery, monnaie virtuelle cryptographique pair à pair
+Comment[tr]=Mystery, eşten eşe kriptografik sanal para birimi
+Exec=mystery-qt %u
+Terminal=false
+Type=Application
+Icon=mystery128
+MimeType=x-scheme-handler/mystery;
+Categories=Office;Finance;
